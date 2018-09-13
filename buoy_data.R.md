@@ -29,4 +29,4 @@ On August 31, 2016 observations at station 41110 started being taken at the 29th
 
 First the two NDBC data frames were merged using an inner join. Because Station 41110 only recorded every half-hour (whereas jmpn7 recorded every six minutes) the resulting data frame has a record for every half-hour. Next the CO-OPS tide data was tacked on using an inner join. Since the tide data was also recorded every six minutes, all observations inbetween the half-hour marks were lost. The final dataset includes swell, wind, and tide records for Wrightsville Beach at every half-hour mark of 2016 (excepting a few days when buoy(s) were down).
 
-Note: Station 41110 recorded at HH:06 and HH:36 - these are the half-hour marks
+_Note: Station 41110 recorded at HH:06 and HH:36 - these are the half-hour marks in the final dataset_
