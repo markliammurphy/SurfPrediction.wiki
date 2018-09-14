@@ -7,4 +7,6 @@ This wiki contains code documentation for each stage of the SurfPrediction proje
 **Getting the data**
 - [buoy_data.r](buoy_data.r)
 
+**Resources**
+- [NDBC Data Dictionary](https://www.ndbc.noaa.gov/measdes.shtml)
 
