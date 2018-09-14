@@ -1,6 +1,6 @@
 ## About
 
-Running this script as is will output a .csv file containing the wave, wind, and tide data for Wrightsville Beach, NC in 2016. 
+Running this script as is will output three .csv files containing the wave, wind, and tide data for Wrightsville Beach, NC in 2016. 
 
 ## Functions
 
@@ -24,6 +24,10 @@ NDBC historical data records time in UTC. To make it compatible with the WBLive 
 #### Correcting Observation Times (Station 41110)
 
 On August 31, 2016 observations at station 41110 started being taken at the 29th and 59th minute every hour, which doesn't match up with the wind data intervals. To account for this, the "date" for each of these observations is rounded up by one minute. There was a 5 day down period before this change occurred; no data exists for August 26, 2016 through August 30, 2016.
+
+## Missing dates
+
+In addition to the 5 missing days in the Station 41110 data, the data from Station jmpn7 is missing 3 days in their entirety. Each of these datasets are also missing a number of observations within 
 
 ## Combining the data
 
